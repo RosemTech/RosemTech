@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi there, I'm Rose! 👋
 
-<!--
-**RosemTech/RosemTech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Computer Science Student | Aspiring AI Engineer
 
-Here are some ideas to get you started:
+I'm passionate about technology, problem-solving and building practical solutions through programming.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Areas of Interest
+- Artificial Intelligence & Machine Learning
+- Data Science & Data Analytics
+- Software Development
+- Mobile Application Development
+
+### 🛠️ Languages & Technologies
+
+**Programming:** Python, Java, C++, C#
+
+**Web Development:** HTML, CSS, JavaScript
+
+**Databases:** MySQL, MongoDB, SQLite
+
+**Tools:** Git, GitHub, VS Code, Android Studio
+
+### 📚 Currently Learning
+- Improving my programming skills.
+- Exploring Artificial Intelligence and Data Science.
+- Building practical software projects.
+
+### 🎯 My Goal
+To grow into a skilled AI Engineer by continuously learning, building meaningful projects and solving real-world problems.
+
+### 🤝 Let's Connect
+I'm always open to learning, collaboration and exploring new ideas.
+
+Thanks for visiting my profile! 😊
